@@ -23,3 +23,5 @@ window.PORTFOLIO_CASES=[
 ];
 const portfolioExtra={"mortgage":[["分析與執行方法","以業務情境整理申請與審查規則，與專業窗口確認作業定義，再映射至前後台流程。"],["關鍵取捨","共用流程與差異條件分開描述，避免將單一申貸情境直接套用至其他情境。此為規劃原則，非獨立決策權的宣稱。"],["實際交付物","前後台流程、產品規格與介面規劃。原始資料不公開。"]],"ocr":[["分析與執行方法","先盤點文件及下游欄位需求，再以文件生命週期拆解資料流與人工確認環節。"],["關鍵取捨","將辨識、分類、欄位抽取分開定義，避免把不同處理責任混成單一功能。可行性仍需工程驗證。"],["實際交付物","平台流程、系統規格及資料架構規劃。"]],"saas":[["分析與執行方法","以企業服務旅程拆解註冊、審核、使用、付款與後台管理需求。"],["關鍵取捨","收費規劃需與實際使用情境配合；需求改變時重新檢視服務範圍，最小可行範圍仍待對齊。"],["實際交付物","企業服務流程、管理介面及收費方案規劃。"]],"creator-loan":[["分析與執行方法","比對新舊產品辦法，將差異整理成業務待確認問題，確認後轉為開發需求。"],["關鍵取捨","不自行推定金融條件，先確認業務定義再進入規格；未公開實際授信門檻。"],["實際交付物","產品辦法差異整理、流程及規格規劃。"]]};
 window.PORTFOLIO_CASES.forEach(item=>{const [background,role,challenge,outcome]=item.sections;const [research,decision,deliverables]=portfolioExtra[item.id];item.sections=[background,role,research,challenge,decision,deliverables,outcome];});
+
+const outputs={mortgage:['前後台流程規劃','產品規格','介面規劃'],ocr:['文件處理流程','系統規格','資料架構規劃'],saas:['企業服務流程','管理介面','收費方案'], 'creator-loan':['產品辦法差異整理','需求流程','規格規劃']};window.PORTFOLIO_CASES.forEach(c=>{c.outputs=outputs[c.id]||[]});
