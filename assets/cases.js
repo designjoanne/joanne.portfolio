@@ -148,8 +148,8 @@ window.PORTFOLIO_CASES = [
       "管理介面",
       "收費方案"
     ],
-    "cover": "./assets/images/saas-veriid-dashboard.png",
-    "hero": "./assets/images/saas-merchant-flow.png"
+    "cover": "./assets/images/saas-cover.png",
+    "hero": "./assets/images/saas-hero.png"
   },
   {
     "id": "creator-loan",
@@ -233,8 +233,8 @@ window.PORTFOLIO_CASES = [
       "操作流程",
       "Wireframe"
     ],
-    "cover": "./assets/images/camera-design-cover.png",
-    "hero": "./assets/images/camera-ffwd.png"
+    "cover": "./assets/images/camera-design-cover.jpg",
+    "hero": "./assets/images/camera-design-hero.png"
   },
   {
     "id": "health-design",
@@ -273,8 +273,8 @@ window.PORTFOLIO_CASES = [
       "雙端操作流程",
       "Wireframe 與 UI"
     ],
-    "cover": "./assets/images/health-APP-cover.png",
-    "hero": "./assets/images/health-DB-hero.png"
+    "cover": "./assets/images/health-design-cover.png",
+    "hero": "./assets/images/health-design-hero.png"
   },
   {
     "id": "travel-product",
@@ -313,8 +313,8 @@ window.PORTFOLIO_CASES = [
       "UX 研究與測試",
       "開發時程規劃"
     ],
-    "cover": "./assets/images/TripFolioAPP-cover.png",
-    "hero": "./assets/images/TripFolioAPP-cover.png"
+    "cover": "./assets/images/travel-product-cover.png",
+    "hero": "./assets/images/travel-product-cover.png"
   },
   {
     "id": "bank-research",
@@ -353,7 +353,7 @@ window.PORTFOLIO_CASES = [
       "主題編碼",
       "研究洞察報告"
     ],
-    "cover": "./assets/images/bank-customer-report.png",
-    "hero": "./assets/images/bank-customer-report.png"
+    "cover": "./assets/images/bank-research-cover.png",
+    "hero": "./assets/images/bank-research-hero.png"
   }
 ];
