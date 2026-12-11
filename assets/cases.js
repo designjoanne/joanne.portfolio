@@ -227,7 +227,11 @@ window.PORTFOLIO_CASES = [
       "User Story",
       "操作流程",
       "Wireframe"
-    ]
+    ],
+    "cover": "./assets/images/camera-beseye.png",
+    "sectionImages": {
+      "2": "./assets/images/camera-ffwd.png"
+    }
   },
   {
     "id": "health-design",
@@ -265,7 +269,11 @@ window.PORTFOLIO_CASES = [
       "競品研究",
       "雙端操作流程",
       "Wireframe 與 UI"
-    ]
+    ],
+    "cover": "./assets/images/health-01.png",
+    "sectionImages": {
+      "3": "./assets/images/health-05.png"
+    }
   },
   {
     "id": "travel-product",
