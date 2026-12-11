@@ -8,7 +8,11 @@ window.PORTFOLIO_CASES = [
     "subtitle": "將金融產品辦法轉化為可執行的系統流程",
     "status": "抵押貸已上線",
     "skills": "業務訪談 · 規則轉譯 · 流程設計",
-    "diagram": ["需求", "規則", "流程"],
+    "diagram": [
+      "需求",
+      "規則",
+      "流程"
+    ],
     "sections": [
       [
         "專案背景",
@@ -43,7 +47,9 @@ window.PORTFOLIO_CASES = [
       "前後台流程規劃",
       "產品規格",
       "介面規劃"
-    ]
+    ],
+    "cover": "./assets/images/mortgage-cover.png",
+    "hero": "./assets/images/mortgage-cover.png"
   },
   {
     "id": "ocr",
@@ -53,7 +59,11 @@ window.PORTFOLIO_CASES = [
     "subtitle": "從單點辨識走向文件資料流整合",
     "status": "開發中",
     "skills": "需求拆解 · 系統規劃 · 資料流",
-    "diagram": ["上傳", "辨識", "校對"],
+    "diagram": [
+      "上傳",
+      "辨識",
+      "校對"
+    ],
     "sections": [
       [
         "專案背景",
@@ -98,7 +108,11 @@ window.PORTFOLIO_CASES = [
     "subtitle": "將既有技術規劃為企業服務",
     "status": "開發中",
     "skills": "B2B 服務 · 商業模式 · 產品規劃",
-    "diagram": ["註冊", "使用", "管理"],
+    "diagram": [
+      "註冊",
+      "使用",
+      "管理"
+    ],
     "sections": [
       [
         "專案背景",
@@ -135,9 +149,7 @@ window.PORTFOLIO_CASES = [
       "收費方案"
     ],
     "cover": "./assets/images/saas-veriid-dashboard.png",
-    "sectionImages": {
-      "5": "./assets/images/saas-merchant-flow.png"
-    }
+    "hero": "./assets/images/saas-merchant-flow.png"
   },
   {
     "id": "creator-loan",
@@ -147,7 +159,11 @@ window.PORTFOLIO_CASES = [
     "subtitle": "將版本差異轉為可確認的開發需求",
     "status": "待開發",
     "skills": "產品辦法分析 · 需求管理 · 規格",
-    "diagram": ["比對", "確認", "規格"],
+    "diagram": [
+      "比對",
+      "確認",
+      "規格"
+    ],
     "sections": [
       [
         "專案背景",
@@ -217,10 +233,8 @@ window.PORTFOLIO_CASES = [
       "操作流程",
       "Wireframe"
     ],
-    "cover": "./assets/images/camera-beseye.png",
-    "sectionImages": {
-      "2": "./assets/images/camera-ffwd.png"
-    }
+    "cover": "./assets/images/camera-design-cover.png",
+    "hero": "./assets/images/camera-ffwd.png"
   },
   {
     "id": "health-design",
@@ -259,10 +273,8 @@ window.PORTFOLIO_CASES = [
       "雙端操作流程",
       "Wireframe 與 UI"
     ],
-    "cover": "./assets/images/health-01.png",
-    "sectionImages": {
-      "3": "./assets/images/health-05.png"
-    }
+    "cover": "./assets/images/health-APP-cover.png",
+    "hero": "./assets/images/health-DB-hero.png"
   },
   {
     "id": "travel-product",
@@ -300,7 +312,9 @@ window.PORTFOLIO_CASES = [
       "競品分析",
       "UX 研究與測試",
       "開發時程規劃"
-    ]
+    ],
+    "cover": "./assets/images/TripFolioAPP-cover.png",
+    "hero": "./assets/images/TripFolioAPP-cover.png"
   },
   {
     "id": "bank-research",
@@ -339,6 +353,7 @@ window.PORTFOLIO_CASES = [
       "主題編碼",
       "研究洞察報告"
     ],
-    "cover": "./assets/images/bank-customer-report.png"
+    "cover": "./assets/images/bank-customer-report.png",
+    "hero": "./assets/images/bank-customer-report.png"
   }
 ];
