@@ -1,3 +1,4 @@
+
 window.PORTFOLIO_CASES = [
   {
     "id": "mortgage",
@@ -7,11 +8,7 @@ window.PORTFOLIO_CASES = [
     "subtitle": "將金融產品辦法轉化為可執行的系統流程",
     "status": "抵押貸已上線",
     "skills": "業務訪談 · 規則轉譯 · 流程設計",
-    "diagram": [
-      "需求",
-      "規則",
-      "流程"
-    ],
+    "diagram": ["需求", "規則", "流程"],
     "sections": [
       [
         "專案背景",
@@ -56,11 +53,7 @@ window.PORTFOLIO_CASES = [
     "subtitle": "從單點辨識走向文件資料流整合",
     "status": "開發中",
     "skills": "需求拆解 · 系統規劃 · 資料流",
-    "diagram": [
-      "上傳",
-      "辨識",
-      "校對"
-    ],
+    "diagram": ["上傳", "辨識", "校對"],
     "sections": [
       [
         "專案背景",
@@ -105,11 +98,7 @@ window.PORTFOLIO_CASES = [
     "subtitle": "將既有技術規劃為企業服務",
     "status": "開發中",
     "skills": "B2B 服務 · 商業模式 · 產品規劃",
-    "diagram": [
-      "註冊",
-      "使用",
-      "管理"
-    ],
+    "diagram": ["註冊", "使用", "管理"],
     "sections": [
       [
         "專案背景",
@@ -133,7 +122,7 @@ window.PORTFOLIO_CASES = [
       ],
       [
         "實際交付物",
-        "企業服務流程、管理介面及收費方案規劃。"
+        "企業服務流程、管理介面及收費方案規劃。圖片為去識別化概念示意，並非實際系統畫面或營運數據。"
       ],
       [
         "階段成果與反思",
@@ -144,7 +133,11 @@ window.PORTFOLIO_CASES = [
       "企業服務流程",
       "管理介面",
       "收費方案"
-    ]
+    ],
+    "cover": "./assets/images/saas-veriid-dashboard.png",
+    "sectionImages": {
+      "5": "./assets/images/saas-merchant-flow.png"
+    }
   },
   {
     "id": "creator-loan",
@@ -154,11 +147,7 @@ window.PORTFOLIO_CASES = [
     "subtitle": "將版本差異轉為可確認的開發需求",
     "status": "待開發",
     "skills": "產品辦法分析 · 需求管理 · 規格",
-    "diagram": [
-      "比對",
-      "確認",
-      "規格"
-    ],
+    "diagram": ["比對", "確認", "規格"],
     "sections": [
       [
         "專案背景",
@@ -342,13 +331,14 @@ window.PORTFOLIO_CASES = [
       ],
       [
         "成果",
-        "原作品集記載安全感議題被採納並納入下一季度 OKR。公開版省略原始問卷、內部統計與客戶原話。"
+        "原作品集記載安全感議題被採納並納入下一季度 OKR。公開版省略原始問卷、內部統計與客戶原話。封面圖表數字僅為示意，非實際研究數據。"
       ]
     ],
     "outputs": [
       "資料清洗",
       "主題編碼",
       "研究洞察報告"
-    ]
+    ],
+    "cover": "./assets/images/bank-customer-report.png"
   }
 ];
